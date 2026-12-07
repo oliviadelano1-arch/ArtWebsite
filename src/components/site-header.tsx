@@ -19,7 +19,7 @@ export function SiteHeader() {
             <CommandMenu />
           </div> */}
           <nav className="flex flex-1 items-center justify-end gap-2">
-            <Search />
+            {/* <Search /> */}
             <ThemeCustomizer hide={true} shrink={true} />
             <Link
               href={siteConfig.links.instagram}

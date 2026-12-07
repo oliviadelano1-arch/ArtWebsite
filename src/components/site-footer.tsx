@@ -12,15 +12,15 @@ export function SiteFooter() {
 
     {
       icon: <InstagramLogoIcon className="w-6 h-6" />,
-      href: "https://www.instagram.com/olivepaintings?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==",  
+      href: "https://www.instagram.com/oliviadelanoart?lqvp=djZlY3d4MjFtZHU3&utm_source=qr",  
       label: "Instagram",
     },
 
   ];
 
   const navLinks = [
-    { label: "Docs", href: "/" },
-    { label: "Works", href: "/" },
+    { label: "About", href: "/" },
+    { label: "Gallery", href: "/" },
 
   ];
 

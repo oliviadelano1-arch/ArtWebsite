@@ -31,7 +31,7 @@ export function MainNav() {
             pathname === "/blocks" ? "text-foreground" : "text-foreground/60"
           )}
         >
-          Works
+          Gallery
         </Link>
         <Link
           variant="link"
@@ -41,7 +41,7 @@ export function MainNav() {
             pathname === "/docs" ? "text-foreground" : "text-foreground/60"
           )}
         >
-          Docs
+          About
         </Link>
         {/* <Link
           href="/docs/components"

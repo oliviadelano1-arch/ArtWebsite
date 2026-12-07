@@ -47,7 +47,7 @@ export const Footer = ({
   return (
     <section className={cn("relative w-full mt-0 overflow-hidden", className)}>
       <footer className="bg-background relative">
-        <div className="max-w-7xl flex flex-col justify-between mx-auto min-h-[30rem] sm:min-h-[25rem] md:min-h-[25rem] relative p-4 py-10">
+        <div className="max-w-7xl flex flex-col justify-between mx-auto  relative p-4 py-10">
           <div className="flex flex-col mb-12 sm:mb-20 md:mb-0 w-full">
             <div className="w-full flex flex-col items-center">
               <div className="space-y-2 flex flex-col items-center flex-1">
@@ -128,24 +128,7 @@ export const Footer = ({
           {brandName.toUpperCase()}
         </div> */}
 
-        <div
-          className="
-    bg-gradient-to-b from-foreground/20 via-foreground/10 to-transparent 
-    bg-clip-text text-transparent leading-none 
-    absolute left-1/2 -translate-x-1/2 bottom-40 md:bottom-32 
-    font-extrabold tracking-tighter pointer-events-none select-none 
-    text-center px-4
 
-    whitespace-normal        /* allow wrapping on mobile */
-    sm:whitespace-nowrap     /* prevent wrapping on tablet+ */
-  "
-          style={{
-            fontSize: "clamp(7rem, 12vw, 20rem)",
-            maxWidth: "95vw",
-          }}
-        >
-          {brandName.toUpperCase()}
-        </div>
 
         {/* Bottom line */}
         <div className="absolute bottom-32 sm:bottom-34 backdrop-blur-sm h-1 bg-gradient-to-r from-transparent via-border to-transparent w-full left-1/2 -translate-x-1/2"></div>
@@ -156,3 +139,24 @@ export const Footer = ({
     </section>
   )
 }
+
+
+
+  //       <div
+  //         className="
+  //   bg-gradient-to-b from-foreground/20 via-foreground/10 to-transparent 
+  //   bg-clip-text text-transparent leading-none 
+  //   absolute left-1/2 -translate-x-1/2 bottom-40 md:bottom-32 
+  //   font-extrabold tracking-tighter pointer-events-none select-none 
+  //   text-center px-4
+
+  //   whitespace-normal        /* allow wrapping on mobile */
+  //   sm:whitespace-nowrap     /* prevent wrapping on tablet+ */
+  // "
+  //         style={{
+  //           fontSize: "clamp(7rem, 12vw, 20rem)",
+  //           maxWidth: "95vw",
+  //         }}
+  //       >
+  //         {brandName.toUpperCase()}
+  //       </div>

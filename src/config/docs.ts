@@ -8,7 +8,7 @@ interface DocsConfig {
 export const docsConfig: DocsConfig = {
   mainNav: [
     {
-      title: "Docs",
+      title: "About",
       href: "/docs",
     },
     // {
@@ -16,7 +16,7 @@ export const docsConfig: DocsConfig = {
     //   href: "/docs/components/breadcrumbs",
     // },
     {
-      title: "Works",
+      title: "Gallery",
       href: "/works",
     },
     // {
@@ -39,11 +39,11 @@ export const docsConfig: DocsConfig = {
           href: "/docs",
           items: [],
         },
-        {
-          title: "Changelog",
-          href: "/docs/changelog",
-          items: [],
-        },
+        // {
+        //   title: "Changelog",
+        //   href: "/docs/changelog",
+        //   items: [],
+        // },
       ],
     },
     // {

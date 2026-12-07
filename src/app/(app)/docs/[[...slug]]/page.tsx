@@ -99,7 +99,7 @@ export default async function DocPage({ params }: DocPageProps) {
         <Breadcrumbs className="mb-4">
           <BreadcrumbItem>
             <BreadcrumbLink className="capitalize" href="/docs">
-              Docs
+              About
             </BreadcrumbLink>
             <BreadcrumbSeparator />
           </BreadcrumbItem>
@@ -141,7 +141,7 @@ export default async function DocPage({ params }: DocPageProps) {
                 className={cn(badgeVariants({ variant: "secondary" }), "gap-1")}
               >
                 <Icons.aria className="size-3" />
-                Docs
+               About
                 <ExternalLinkIcon className="size-3" />
               </Link>
             )}
